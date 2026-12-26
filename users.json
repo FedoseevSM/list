@@ -1,0 +1,2302 @@
+[
+    {
+      "id": 1,
+      "name": "Виктория Зайцева",
+      "username": "v.zaytseva37",
+      "email": "v.zaytseva37@rambler.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 203",
+        "city": "Тула",
+        "zipcode": "300060",
+        "geo": {
+          "lat": "54.2577",
+          "lng": "37.6207"
+        }
+      },
+      "phone": "+7 (980) 640-40-10",
+      "website": "zaytseva.ru",
+      "company": {
+        "name": "ООО «Север»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Полина Козлова",
+      "username": "p.kozlova89",
+      "email": "p.kozlova89@mail.ru",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 190",
+        "city": "Воронеж",
+        "zipcode": "394098",
+        "geo": {
+          "lat": "51.7470",
+          "lng": "39.2075"
+        }
+      },
+      "phone": "+7 (900) 436-79-73",
+      "website": "kozlova.ru",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Дарья Смирнова",
+      "username": "d.smirnova3",
+      "email": "d.smirnova3@rambler.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 142",
+        "city": "Санкт-Петербург",
+        "zipcode": "190093",
+        "geo": {
+          "lat": "59.9029",
+          "lng": "30.3320"
+        }
+      },
+      "phone": "+7 (910) 781-14-70",
+      "website": "smirnova.com",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Олег Смирнов",
+      "username": "o.smirnov72",
+      "email": "o.smirnov72@rambler.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 212",
+        "city": "Санкт-Петербург",
+        "zipcode": "190049",
+        "geo": {
+          "lat": "59.8745",
+          "lng": "30.4197"
+        }
+      },
+      "phone": "+7 (980) 519-47-56",
+      "website": "smirnov.su",
+      "company": {
+        "name": "ООО «Горизонт»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Роман Новиков",
+      "username": "r.novikov12",
+      "email": "r.novikov12@yandex.ru",
+      "address": {
+        "street": "ул. Набережная",
+        "suite": "кв. 184",
+        "city": "Москва",
+        "zipcode": "101063",
+        "geo": {
+          "lat": "55.6564",
+          "lng": "37.5313"
+        }
+      },
+      "phone": "+7 (980) 327-83-87",
+      "website": "novikov.net",
+      "company": {
+        "name": "ООО «Горизонт»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Елена Соловьёва",
+      "username": "e.soloveva45",
+      "email": "e.soloveva45@bk.ru",
+      "address": {
+        "street": "ул. Пушкина",
+        "suite": "кв. 63",
+        "city": "Новосибирск",
+        "zipcode": "630013",
+        "geo": {
+          "lat": "54.9421",
+          "lng": "83.0203"
+        }
+      },
+      "phone": "+7 (910) 895-64-57",
+      "website": "soloveva.com",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Илья Зайцев",
+      "username": "i.zaytsev95",
+      "email": "i.zaytsev95@bk.ru",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 227",
+        "city": "Липецк",
+        "zipcode": "398044",
+        "geo": {
+          "lat": "52.6013",
+          "lng": "39.5459"
+        }
+      },
+      "phone": "+7 (915) 997-41-30",
+      "website": "zaytsev.ru",
+      "company": {
+        "name": "ООО «Русь»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Наталья Петрова",
+      "username": "n.petrova85",
+      "email": "n.petrova85@gmail.com",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 108",
+        "city": "Казань",
+        "zipcode": "420031",
+        "geo": {
+          "lat": "55.7302",
+          "lng": "49.0203"
+        }
+      },
+      "phone": "+7 (926) 760-28-29",
+      "website": "petrova.su",
+      "company": {
+        "name": "ООО «Ромашка»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Денис Семёнов",
+      "username": "d.semenov28",
+      "email": "d.semenov28@gmail.com",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 226",
+        "city": "Москва",
+        "zipcode": "101047",
+        "geo": {
+          "lat": "55.7761",
+          "lng": "37.6025"
+        }
+      },
+      "phone": "+7 (960) 415-27-78",
+      "website": "semenov.net",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Елена Иванова",
+      "username": "e.ivanova76",
+      "email": "e.ivanova76@gmail.com",
+      "address": {
+        "street": "ул. Парковая",
+        "suite": "кв. 64",
+        "city": "Казань",
+        "zipcode": "420074",
+        "geo": {
+          "lat": "55.7803",
+          "lng": "49.1430"
+        }
+      },
+      "phone": "+7 (910) 236-28-22",
+      "website": "ivanova.su",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Андрей Смирнов",
+      "username": "a.smirnov84",
+      "email": "a.smirnov84@gmail.com",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 78",
+        "city": "Санкт-Петербург",
+        "zipcode": "190068",
+        "geo": {
+          "lat": "60.0227",
+          "lng": "30.3144"
+        }
+      },
+      "phone": "+7 (915) 736-31-33",
+      "website": "smirnov.com",
+      "company": {
+        "name": "ООО «Альфа-Софт»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Игорь Голубев",
+      "username": "i.golubev8",
+      "email": "i.golubev8@mail.ru",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 119",
+        "city": "Елец",
+        "zipcode": "399748",
+        "geo": {
+          "lat": "52.6032",
+          "lng": "38.5150"
+        }
+      },
+      "phone": "+7 (915) 358-99-87",
+      "website": "golubev.net",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Наталья Морозова",
+      "username": "n.morozova71",
+      "email": "n.morozova71@rambler.ru",
+      "address": {
+        "street": "ул. Лесная",
+        "suite": "кв. 26",
+        "city": "Самара",
+        "zipcode": "443069",
+        "geo": {
+          "lat": "53.2161",
+          "lng": "50.1018"
+        }
+      },
+      "phone": "+7 (926) 629-49-47",
+      "website": "morozova.com",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Матвей Смирнов",
+      "username": "m.smirnov85",
+      "email": "m.smirnov85@rambler.ru",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 223",
+        "city": "Новосибирск",
+        "zipcode": "630009",
+        "geo": {
+          "lat": "55.0387",
+          "lng": "82.9610"
+        }
+      },
+      "phone": "+7 (960) 617-89-12",
+      "website": "smirnov.su",
+      "company": {
+        "name": "ООО «Русь»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Татьяна Смирнова",
+      "username": "t.smirnova4",
+      "email": "t.smirnova4@mail.ru",
+      "address": {
+        "street": "ул. Парковая",
+        "suite": "кв. 112",
+        "city": "Воронеж",
+        "zipcode": "394005",
+        "geo": {
+          "lat": "51.6214",
+          "lng": "39.2251"
+        }
+      },
+      "phone": "+7 (950) 841-64-68",
+      "website": "smirnova.com",
+      "company": {
+        "name": "ООО «Альфа-Софт»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Максим Петров",
+      "username": "m.petrov23",
+      "email": "m.petrov23@rambler.ru",
+      "address": {
+        "street": "ул. Садовая",
+        "suite": "кв. 184",
+        "city": "Нижний Новгород",
+        "zipcode": "603077",
+        "geo": {
+          "lat": "56.3746",
+          "lng": "43.9920"
+        }
+      },
+      "phone": "+7 (920) 351-71-73",
+      "website": "petrov.su",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Александр Соколов",
+      "username": "a.sokolov26",
+      "email": "a.sokolov26@gmail.com",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 184",
+        "city": "Новосибирск",
+        "zipcode": "630018",
+        "geo": {
+          "lat": "54.9265",
+          "lng": "82.8708"
+        }
+      },
+      "phone": "+7 (980) 409-89-58",
+      "website": "sokolov.su",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Екатерина Соловьёва",
+      "username": "e.soloveva75",
+      "email": "e.soloveva75@yandex.ru",
+      "address": {
+        "street": "ул. Пушкина",
+        "suite": "кв. 21",
+        "city": "Тула",
+        "zipcode": "300003",
+        "geo": {
+          "lat": "54.1605",
+          "lng": "37.5690"
+        }
+      },
+      "phone": "+7 (910) 797-74-35",
+      "website": "soloveva.com",
+      "company": {
+        "name": "ООО «Меридиан»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Алексей Васильев",
+      "username": "a.vasilev52",
+      "email": "a.vasilev52@rambler.ru",
+      "address": {
+        "street": "ул. Школьная",
+        "suite": "кв. 158",
+        "city": "Нижний Новгород",
+        "zipcode": "603085",
+        "geo": {
+          "lat": "56.2526",
+          "lng": "43.8710"
+        }
+      },
+      "phone": "+7 (950) 736-44-22",
+      "website": "vasilev.com",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 20,
+      "name": "Матвей Иванов",
+      "username": "m.ivanov65",
+      "email": "m.ivanov65@bk.ru",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 102",
+        "city": "Санкт-Петербург",
+        "zipcode": "190077",
+        "geo": {
+          "lat": "59.9225",
+          "lng": "30.3250"
+        }
+      },
+      "phone": "+7 (900) 657-28-22",
+      "website": "ivanov.net",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 21,
+      "name": "Матвей Соколов",
+      "username": "m.sokolov74",
+      "email": "m.sokolov74@rambler.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 216",
+        "city": "Липецк",
+        "zipcode": "398006",
+        "geo": {
+          "lat": "52.5648",
+          "lng": "39.5542"
+        }
+      },
+      "phone": "+7 (980) 350-38-83",
+      "website": "sokolov.su",
+      "company": {
+        "name": "ООО «Ромашка»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 22,
+      "name": "Татьяна Лебедева",
+      "username": "t.lebedeva8",
+      "email": "t.lebedeva8@rambler.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 156",
+        "city": "Липецк",
+        "zipcode": "398068",
+        "geo": {
+          "lat": "52.6272",
+          "lng": "39.5650"
+        }
+      },
+      "phone": "+7 (926) 256-44-29",
+      "website": "lebedeva.net",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 23,
+      "name": "Максим Смирнов",
+      "username": "m.smirnov66",
+      "email": "m.smirnov66@mail.ru",
+      "address": {
+        "street": "ул. Парковая",
+        "suite": "кв. 213",
+        "city": "Липецк",
+        "zipcode": "398024",
+        "geo": {
+          "lat": "52.5751",
+          "lng": "39.5413"
+        }
+      },
+      "phone": "+7 (910) 138-84-73",
+      "website": "smirnov.net",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 24,
+      "name": "Мария Козлова",
+      "username": "m.kozlova69",
+      "email": "m.kozlova69@gmail.com",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 51",
+        "city": "Новосибирск",
+        "zipcode": "630088",
+        "geo": {
+          "lat": "54.9471",
+          "lng": "83.0265"
+        }
+      },
+      "phone": "+7 (950) 180-51-38",
+      "website": "kozlova.com",
+      "company": {
+        "name": "ООО «Горизонт»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 25,
+      "name": "Алексей Иванов",
+      "username": "a.ivanov48",
+      "email": "a.ivanov48@rambler.ru",
+      "address": {
+        "street": "ул. Школьная",
+        "suite": "кв. 42",
+        "city": "Елец",
+        "zipcode": "399796",
+        "geo": {
+          "lat": "52.6849",
+          "lng": "38.5829"
+        }
+      },
+      "phone": "+7 (900) 322-97-92",
+      "website": "ivanov.ru",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 26,
+      "name": "Матвей Иванов",
+      "username": "m.ivanov23",
+      "email": "m.ivanov23@bk.ru",
+      "address": {
+        "street": "ул. Пушкина",
+        "suite": "кв. 156",
+        "city": "Новосибирск",
+        "zipcode": "630003",
+        "geo": {
+          "lat": "55.0595",
+          "lng": "82.9651"
+        }
+      },
+      "phone": "+7 (910) 286-78-74",
+      "website": "ivanov.su",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 27,
+      "name": "Владимир Соловьёв",
+      "username": "v.solovev31",
+      "email": "v.solovev31@rambler.ru",
+      "address": {
+        "street": "ул. Лесная",
+        "suite": "кв. 46",
+        "city": "Санкт-Петербург",
+        "zipcode": "190045",
+        "geo": {
+          "lat": "59.9423",
+          "lng": "30.3981"
+        }
+      },
+      "phone": "+7 (926) 686-26-13",
+      "website": "solovev.su",
+      "company": {
+        "name": "ООО «Меридиан»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 28,
+      "name": "Артём Виноградов",
+      "username": "a.vinogradov48",
+      "email": "a.vinogradov48@bk.ru",
+      "address": {
+        "street": "ул. Пушкина",
+        "suite": "кв. 32",
+        "city": "Самара",
+        "zipcode": "443020",
+        "geo": {
+          "lat": "53.1439",
+          "lng": "50.0851"
+        }
+      },
+      "phone": "+7 (960) 889-73-34",
+      "website": "vinogradov.com",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 29,
+      "name": "Илья Семёнов",
+      "username": "i.semenov34",
+      "email": "i.semenov34@mail.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 220",
+        "city": "Нижний Новгород",
+        "zipcode": "603058",
+        "geo": {
+          "lat": "56.2377",
+          "lng": "43.9939"
+        }
+      },
+      "phone": "+7 (926) 700-66-48",
+      "website": "semenov.com",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 30,
+      "name": "Татьяна Петрова",
+      "username": "t.petrova86",
+      "email": "t.petrova86@bk.ru",
+      "address": {
+        "street": "ул. Пушкина",
+        "suite": "кв. 148",
+        "city": "Москва",
+        "zipcode": "101058",
+        "geo": {
+          "lat": "55.6952",
+          "lng": "37.5628"
+        }
+      },
+      "phone": "+7 (980) 931-71-96",
+      "website": "petrova.ru",
+      "company": {
+        "name": "ООО «Ромашка»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 31,
+      "name": "Владимир Соловьёв",
+      "username": "v.solovev73",
+      "email": "v.solovev73@rambler.ru",
+      "address": {
+        "street": "ул. Лесная",
+        "suite": "кв. 184",
+        "city": "Екатеринбург",
+        "zipcode": "620088",
+        "geo": {
+          "lat": "56.7530",
+          "lng": "60.5570"
+        }
+      },
+      "phone": "+7 (903) 483-93-42",
+      "website": "solovev.su",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 32,
+      "name": "Максим Морозов",
+      "username": "m.morozov82",
+      "email": "m.morozov82@yandex.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 193",
+        "city": "Воронеж",
+        "zipcode": "394033",
+        "geo": {
+          "lat": "51.5928",
+          "lng": "39.2077"
+        }
+      },
+      "phone": "+7 (915) 626-36-27",
+      "website": "morozov.su",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 33,
+      "name": "Алина Волкова",
+      "username": "a.volkova67",
+      "email": "a.volkova67@gmail.com",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 50",
+        "city": "Тула",
+        "zipcode": "300018",
+        "geo": {
+          "lat": "54.1528",
+          "lng": "37.5707"
+        }
+      },
+      "phone": "+7 (950) 161-25-87",
+      "website": "volkova.ru",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 34,
+      "name": "Павел Голубев",
+      "username": "p.golubev71",
+      "email": "p.golubev71@gmail.com",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 163",
+        "city": "Самара",
+        "zipcode": "443002",
+        "geo": {
+          "lat": "53.2230",
+          "lng": "50.0733"
+        }
+      },
+      "phone": "+7 (926) 511-66-91",
+      "website": "golubev.su",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 35,
+      "name": "Полина Козлова",
+      "username": "p.kozlova83",
+      "email": "p.kozlova83@rambler.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 199",
+        "city": "Москва",
+        "zipcode": "101075",
+        "geo": {
+          "lat": "55.8362",
+          "lng": "37.6671"
+        }
+      },
+      "phone": "+7 (926) 601-29-31",
+      "website": "kozlova.ru",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 36,
+      "name": "Анна Павлова",
+      "username": "a.pavlova26",
+      "email": "a.pavlova26@yandex.ru",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 160",
+        "city": "Липецк",
+        "zipcode": "398020",
+        "geo": {
+          "lat": "52.6726",
+          "lng": "39.5150"
+        }
+      },
+      "phone": "+7 (903) 270-78-92",
+      "website": "pavlova.ru",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 37,
+      "name": "Артём Лебедев",
+      "username": "a.lebedev3",
+      "email": "a.lebedev3@mail.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 57",
+        "city": "Самара",
+        "zipcode": "443076",
+        "geo": {
+          "lat": "53.2095",
+          "lng": "50.0491"
+        }
+      },
+      "phone": "+7 (950) 690-76-99",
+      "website": "lebedev.ru",
+      "company": {
+        "name": "ООО «Альфа-Софт»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 38,
+      "name": "Матвей Зайцев",
+      "username": "m.zaytsev74",
+      "email": "m.zaytsev74@rambler.ru",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 229",
+        "city": "Москва",
+        "zipcode": "101051",
+        "geo": {
+          "lat": "55.8101",
+          "lng": "37.6332"
+        }
+      },
+      "phone": "+7 (910) 138-91-20",
+      "website": "zaytsev.net",
+      "company": {
+        "name": "ООО «Русь»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 39,
+      "name": "Алексей Морозов",
+      "username": "a.morozov48",
+      "email": "a.morozov48@rambler.ru",
+      "address": {
+        "street": "ул. Парковая",
+        "suite": "кв. 68",
+        "city": "Новосибирск",
+        "zipcode": "630049",
+        "geo": {
+          "lat": "55.0917",
+          "lng": "82.8943"
+        }
+      },
+      "phone": "+7 (903) 394-84-21",
+      "website": "morozov.su",
+      "company": {
+        "name": "ООО «Север»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 40,
+      "name": "Татьяна Кузнецова",
+      "username": "t.kuznetsova85",
+      "email": "t.kuznetsova85@rambler.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 13",
+        "city": "Казань",
+        "zipcode": "420047",
+        "geo": {
+          "lat": "55.8452",
+          "lng": "49.1719"
+        }
+      },
+      "phone": "+7 (980) 807-23-90",
+      "website": "kuznetsova.su",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 41,
+      "name": "Дмитрий Семёнов",
+      "username": "d.semenov39",
+      "email": "d.semenov39@bk.ru",
+      "address": {
+        "street": "ул. Садовая",
+        "suite": "кв. 112",
+        "city": "Тула",
+        "zipcode": "300023",
+        "geo": {
+          "lat": "54.2502",
+          "lng": "37.5219"
+        }
+      },
+      "phone": "+7 (980) 305-30-14",
+      "website": "semenov.com",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 42,
+      "name": "Полина Козлова",
+      "username": "p.kozlova58",
+      "email": "p.kozlova58@yandex.ru",
+      "address": {
+        "street": "ул. Набережная",
+        "suite": "кв. 91",
+        "city": "Тула",
+        "zipcode": "300067",
+        "geo": {
+          "lat": "54.2653",
+          "lng": "37.5562"
+        }
+      },
+      "phone": "+7 (910) 808-57-71",
+      "website": "kozlova.com",
+      "company": {
+        "name": "ООО «Север»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 43,
+      "name": "Полина Смирнова",
+      "username": "p.smirnova32",
+      "email": "p.smirnova32@gmail.com",
+      "address": {
+        "street": "ул. Садовая",
+        "suite": "кв. 144",
+        "city": "Москва",
+        "zipcode": "101048",
+        "geo": {
+          "lat": "55.8200",
+          "lng": "37.6738"
+        }
+      },
+      "phone": "+7 (950) 128-90-83",
+      "website": "smirnova.net",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 44,
+      "name": "Илья Кузнецов",
+      "username": "i.kuznetsov27",
+      "email": "i.kuznetsov27@rambler.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 128",
+        "city": "Москва",
+        "zipcode": "101083",
+        "geo": {
+          "lat": "55.7961",
+          "lng": "37.6201"
+        }
+      },
+      "phone": "+7 (910) 770-65-58",
+      "website": "kuznetsov.net",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 45,
+      "name": "Виктория Иванова",
+      "username": "v.ivanova22",
+      "email": "v.ivanova22@rambler.ru",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 196",
+        "city": "Санкт-Петербург",
+        "zipcode": "190060",
+        "geo": {
+          "lat": "59.8440",
+          "lng": "30.3624"
+        }
+      },
+      "phone": "+7 (903) 280-75-84",
+      "website": "ivanova.net",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 46,
+      "name": "Татьяна Виноградова",
+      "username": "t.vinogradova36",
+      "email": "t.vinogradova36@gmail.com",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 180",
+        "city": "Санкт-Петербург",
+        "zipcode": "190052",
+        "geo": {
+          "lat": "60.0013",
+          "lng": "30.4310"
+        }
+      },
+      "phone": "+7 (920) 574-90-50",
+      "website": "vinogradova.net",
+      "company": {
+        "name": "ООО «Север»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 47,
+      "name": "Алина Соловьёва",
+      "username": "a.soloveva81",
+      "email": "a.soloveva81@yandex.ru",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 72",
+        "city": "Воронеж",
+        "zipcode": "394020",
+        "geo": {
+          "lat": "51.5727",
+          "lng": "39.1524"
+        }
+      },
+      "phone": "+7 (910) 908-54-98",
+      "website": "soloveva.com",
+      "company": {
+        "name": "ООО «Горизонт»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 48,
+      "name": "Алексей Волков",
+      "username": "a.volkov88",
+      "email": "a.volkov88@bk.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 218",
+        "city": "Ростов-на-Дону",
+        "zipcode": "344016",
+        "geo": {
+          "lat": "47.3051",
+          "lng": "39.7258"
+        }
+      },
+      "phone": "+7 (910) 721-35-22",
+      "website": "volkov.com",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 49,
+      "name": "Ольга Васильева",
+      "username": "o.vasileva38",
+      "email": "o.vasileva38@mail.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 77",
+        "city": "Екатеринбург",
+        "zipcode": "620041",
+        "geo": {
+          "lat": "56.7844",
+          "lng": "60.6700"
+        }
+      },
+      "phone": "+7 (915) 185-89-69",
+      "website": "vasileva.su",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 50,
+      "name": "Юлия Павлова",
+      "username": "y.pavlova49",
+      "email": "y.pavlova49@rambler.ru",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 231",
+        "city": "Москва",
+        "zipcode": "101091",
+        "geo": {
+          "lat": "55.7669",
+          "lng": "37.6982"
+        }
+      },
+      "phone": "+7 (910) 936-80-25",
+      "website": "pavlova.ru",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 51,
+      "name": "Александр Смирнов",
+      "username": "a.smirnov12",
+      "email": "a.smirnov12@bk.ru",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 94",
+        "city": "Нижний Новгород",
+        "zipcode": "603077",
+        "geo": {
+          "lat": "56.3692",
+          "lng": "43.9937"
+        }
+      },
+      "phone": "+7 (960) 867-43-33",
+      "website": "smirnov.net",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 52,
+      "name": "Алина Попова",
+      "username": "a.popova53",
+      "email": "a.popova53@gmail.com",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 67",
+        "city": "Липецк",
+        "zipcode": "398098",
+        "geo": {
+          "lat": "52.5736",
+          "lng": "39.5783"
+        }
+      },
+      "phone": "+7 (903) 477-78-75",
+      "website": "popova.ru",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 53,
+      "name": "Владимир Волков",
+      "username": "v.volkov38",
+      "email": "v.volkov38@bk.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 169",
+        "city": "Нижний Новгород",
+        "zipcode": "603070",
+        "geo": {
+          "lat": "56.2911",
+          "lng": "43.9904"
+        }
+      },
+      "phone": "+7 (926) 424-88-85",
+      "website": "volkov.su",
+      "company": {
+        "name": "ООО «Горизонт»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 54,
+      "name": "Кирилл Лебедев",
+      "username": "k.lebedev23",
+      "email": "k.lebedev23@bk.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 246",
+        "city": "Тула",
+        "zipcode": "300021",
+        "geo": {
+          "lat": "54.1150",
+          "lng": "37.6629"
+        }
+      },
+      "phone": "+7 (920) 952-71-64",
+      "website": "lebedev.net",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 55,
+      "name": "Юлия Кузнецова",
+      "username": "y.kuznetsova73",
+      "email": "y.kuznetsova73@mail.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 138",
+        "city": "Казань",
+        "zipcode": "420021",
+        "geo": {
+          "lat": "55.8354",
+          "lng": "49.1085"
+        }
+      },
+      "phone": "+7 (980) 618-91-40",
+      "website": "kuznetsova.su",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 56,
+      "name": "Виктория Соколова",
+      "username": "v.sokolova25",
+      "email": "v.sokolova25@mail.ru",
+      "address": {
+        "street": "ул. Набережная",
+        "suite": "кв. 75",
+        "city": "Екатеринбург",
+        "zipcode": "620048",
+        "geo": {
+          "lat": "56.8225",
+          "lng": "60.6841"
+        }
+      },
+      "phone": "+7 (920) 838-90-95",
+      "website": "sokolova.su",
+      "company": {
+        "name": "ООО «Русь»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 57,
+      "name": "Илья Петров",
+      "username": "i.petrov47",
+      "email": "i.petrov47@gmail.com",
+      "address": {
+        "street": "ул. Садовая",
+        "suite": "кв. 246",
+        "city": "Тула",
+        "zipcode": "300043",
+        "geo": {
+          "lat": "54.2020",
+          "lng": "37.6209"
+        }
+      },
+      "phone": "+7 (920) 795-30-39",
+      "website": "petrov.com",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 58,
+      "name": "Юлия Соколова",
+      "username": "y.sokolova77",
+      "email": "y.sokolova77@bk.ru",
+      "address": {
+        "street": "ул. Набережная",
+        "suite": "кв. 236",
+        "city": "Новосибирск",
+        "zipcode": "630086",
+        "geo": {
+          "lat": "55.0293",
+          "lng": "82.8425"
+        }
+      },
+      "phone": "+7 (900) 968-96-71",
+      "website": "sokolova.com",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 59,
+      "name": "Владимир Петров",
+      "username": "v.petrov19",
+      "email": "v.petrov19@yandex.ru",
+      "address": {
+        "street": "ул. Лесная",
+        "suite": "кв. 98",
+        "city": "Липецк",
+        "zipcode": "398082",
+        "geo": {
+          "lat": "52.6283",
+          "lng": "39.5036"
+        }
+      },
+      "phone": "+7 (950) 451-25-96",
+      "website": "petrov.com",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 60,
+      "name": "Екатерина Петрова",
+      "username": "e.petrova49",
+      "email": "e.petrova49@gmail.com",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 103",
+        "city": "Санкт-Петербург",
+        "zipcode": "190093",
+        "geo": {
+          "lat": "59.9298",
+          "lng": "30.2519"
+        }
+      },
+      "phone": "+7 (950) 155-77-83",
+      "website": "petrova.net",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 61,
+      "name": "Никита Кузнецов",
+      "username": "n.kuznetsov51",
+      "email": "n.kuznetsov51@rambler.ru",
+      "address": {
+        "street": "ул. Парковая",
+        "suite": "кв. 116",
+        "city": "Нижний Новгород",
+        "zipcode": "603061",
+        "geo": {
+          "lat": "56.3488",
+          "lng": "44.0129"
+        }
+      },
+      "phone": "+7 (900) 521-41-92",
+      "website": "kuznetsov.ru",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 62,
+      "name": "Ирина Новикова",
+      "username": "i.novikova74",
+      "email": "i.novikova74@bk.ru",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 60",
+        "city": "Казань",
+        "zipcode": "420099",
+        "geo": {
+          "lat": "55.8839",
+          "lng": "49.1538"
+        }
+      },
+      "phone": "+7 (950) 489-53-34",
+      "website": "novikova.net",
+      "company": {
+        "name": "ООО «Север»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 63,
+      "name": "Александр Смирнов",
+      "username": "a.smirnov9",
+      "email": "a.smirnov9@mail.ru",
+      "address": {
+        "street": "ул. Школьная",
+        "suite": "кв. 243",
+        "city": "Казань",
+        "zipcode": "420083",
+        "geo": {
+          "lat": "55.7900",
+          "lng": "49.1645"
+        }
+      },
+      "phone": "+7 (950) 437-59-39",
+      "website": "smirnov.net",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 64,
+      "name": "Максим Лебедев",
+      "username": "m.lebedev81",
+      "email": "m.lebedev81@rambler.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 141",
+        "city": "Новосибирск",
+        "zipcode": "630065",
+        "geo": {
+          "lat": "54.9884",
+          "lng": "82.8570"
+        }
+      },
+      "phone": "+7 (980) 870-28-21",
+      "website": "lebedev.su",
+      "company": {
+        "name": "ООО «Прогресс»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 65,
+      "name": "Ольга Козлова",
+      "username": "o.kozlova27",
+      "email": "o.kozlova27@mail.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 167",
+        "city": "Казань",
+        "zipcode": "420093",
+        "geo": {
+          "lat": "55.7366",
+          "lng": "49.0732"
+        }
+      },
+      "phone": "+7 (950) 712-99-35",
+      "website": "kozlova.ru",
+      "company": {
+        "name": "ООО «Альфа-Софт»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 66,
+      "name": "Кирилл Петров",
+      "username": "k.petrov97",
+      "email": "k.petrov97@yandex.ru",
+      "address": {
+        "street": "ул. Школьная",
+        "suite": "кв. 205",
+        "city": "Елец",
+        "zipcode": "399789",
+        "geo": {
+          "lat": "52.6082",
+          "lng": "38.4139"
+        }
+      },
+      "phone": "+7 (960) 860-93-44",
+      "website": "petrov.ru",
+      "company": {
+        "name": "ООО «Ромашка»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 67,
+      "name": "Ирина Виноградова",
+      "username": "i.vinogradova50",
+      "email": "i.vinogradova50@gmail.com",
+      "address": {
+        "street": "ул. Набережная",
+        "suite": "кв. 119",
+        "city": "Ростов-на-Дону",
+        "zipcode": "344090",
+        "geo": {
+          "lat": "47.2869",
+          "lng": "39.6177"
+        }
+      },
+      "phone": "+7 (920) 934-90-97",
+      "website": "vinogradova.ru",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 68,
+      "name": "Виктория Петрова",
+      "username": "v.petrova77",
+      "email": "v.petrova77@yandex.ru",
+      "address": {
+        "street": "ул. Лесная",
+        "suite": "кв. 10",
+        "city": "Липецк",
+        "zipcode": "398033",
+        "geo": {
+          "lat": "52.6054",
+          "lng": "39.5031"
+        }
+      },
+      "phone": "+7 (980) 330-13-20",
+      "website": "petrova.net",
+      "company": {
+        "name": "ООО «Альфа-Софт»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 69,
+      "name": "Матвей Васильев",
+      "username": "m.vasilev61",
+      "email": "m.vasilev61@gmail.com",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 125",
+        "city": "Нижний Новгород",
+        "zipcode": "603081",
+        "geo": {
+          "lat": "56.3443",
+          "lng": "43.9041"
+        }
+      },
+      "phone": "+7 (980) 781-53-37",
+      "website": "vasilev.ru",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 70,
+      "name": "Алексей Иванов",
+      "username": "a.ivanov2",
+      "email": "a.ivanov2@rambler.ru",
+      "address": {
+        "street": "ул. Пушкина",
+        "suite": "кв. 241",
+        "city": "Самара",
+        "zipcode": "443009",
+        "geo": {
+          "lat": "53.1247",
+          "lng": "50.0523"
+        }
+      },
+      "phone": "+7 (900) 242-92-94",
+      "website": "ivanov.com",
+      "company": {
+        "name": "ООО «Русь»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 71,
+      "name": "Екатерина Семёнова",
+      "username": "e.semenova7",
+      "email": "e.semenova7@yandex.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 166",
+        "city": "Новосибирск",
+        "zipcode": "630044",
+        "geo": {
+          "lat": "54.9649",
+          "lng": "82.9700"
+        }
+      },
+      "phone": "+7 (920) 405-56-59",
+      "website": "semenova.net",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 72,
+      "name": "Никита Виноградов",
+      "username": "n.vinogradov35",
+      "email": "n.vinogradov35@yandex.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 67",
+        "city": "Москва",
+        "zipcode": "101081",
+        "geo": {
+          "lat": "55.7642",
+          "lng": "37.6851"
+        }
+      },
+      "phone": "+7 (915) 761-86-50",
+      "website": "vinogradov.net",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 73,
+      "name": "Дмитрий Богданов",
+      "username": "d.bogdanov59",
+      "email": "d.bogdanov59@yandex.ru",
+      "address": {
+        "street": "ул. Школьная",
+        "suite": "кв. 173",
+        "city": "Москва",
+        "zipcode": "101054",
+        "geo": {
+          "lat": "55.7465",
+          "lng": "37.6223"
+        }
+      },
+      "phone": "+7 (980) 546-65-97",
+      "website": "bogdanov.com",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 74,
+      "name": "Никита Семёнов",
+      "username": "n.semenov72",
+      "email": "n.semenov72@bk.ru",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 82",
+        "city": "Санкт-Петербург",
+        "zipcode": "190033",
+        "geo": {
+          "lat": "59.9196",
+          "lng": "30.2600"
+        }
+      },
+      "phone": "+7 (900) 368-41-49",
+      "website": "semenov.su",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 75,
+      "name": "Ирина Соловьёва",
+      "username": "i.soloveva23",
+      "email": "i.soloveva23@rambler.ru",
+      "address": {
+        "street": "ул. Садовая",
+        "suite": "кв. 178",
+        "city": "Нижний Новгород",
+        "zipcode": "603061",
+        "geo": {
+          "lat": "56.2410",
+          "lng": "43.9664"
+        }
+      },
+      "phone": "+7 (910) 717-41-88",
+      "website": "soloveva.su",
+      "company": {
+        "name": "ООО «Меридиан»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 76,
+      "name": "Екатерина Попова",
+      "username": "e.popova99",
+      "email": "e.popova99@bk.ru",
+      "address": {
+        "street": "ул. Пушкина",
+        "suite": "кв. 142",
+        "city": "Нижний Новгород",
+        "zipcode": "603060",
+        "geo": {
+          "lat": "56.2734",
+          "lng": "43.8992"
+        }
+      },
+      "phone": "+7 (915) 487-49-83",
+      "website": "popova.com",
+      "company": {
+        "name": "ООО «Горизонт»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 77,
+      "name": "Анастасия Виноградова",
+      "username": "a.vinogradova77",
+      "email": "a.vinogradova77@mail.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 169",
+        "city": "Новосибирск",
+        "zipcode": "630096",
+        "geo": {
+          "lat": "54.9084",
+          "lng": "82.8963"
+        }
+      },
+      "phone": "+7 (903) 913-31-97",
+      "website": "vinogradova.ru",
+      "company": {
+        "name": "ООО «Ромашка»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 78,
+      "name": "Егор Смирнов",
+      "username": "e.smirnov88",
+      "email": "e.smirnov88@rambler.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 160",
+        "city": "Ростов-на-Дону",
+        "zipcode": "344026",
+        "geo": {
+          "lat": "47.1512",
+          "lng": "39.6049"
+        }
+      },
+      "phone": "+7 (903) 901-96-72",
+      "website": "smirnov.su",
+      "company": {
+        "name": "ООО «Меридиан»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 79,
+      "name": "Егор Богданов",
+      "username": "e.bogdanov18",
+      "email": "e.bogdanov18@mail.ru",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 145",
+        "city": "Воронеж",
+        "zipcode": "394093",
+        "geo": {
+          "lat": "51.7010",
+          "lng": "39.1533"
+        }
+      },
+      "phone": "+7 (915) 417-89-90",
+      "website": "bogdanov.ru",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 80,
+      "name": "Татьяна Смирнова",
+      "username": "t.smirnova76",
+      "email": "t.smirnova76@gmail.com",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 139",
+        "city": "Елец",
+        "zipcode": "399797",
+        "geo": {
+          "lat": "52.6080",
+          "lng": "38.5898"
+        }
+      },
+      "phone": "+7 (900) 544-38-16",
+      "website": "smirnova.com",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 81,
+      "name": "Михаил Виноградов",
+      "username": "m.vinogradov50",
+      "email": "m.vinogradov50@bk.ru",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 154",
+        "city": "Новосибирск",
+        "zipcode": "630004",
+        "geo": {
+          "lat": "54.9708",
+          "lng": "82.9318"
+        }
+      },
+      "phone": "+7 (950) 997-22-57",
+      "website": "vinogradov.ru",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 82,
+      "name": "Александр Попов",
+      "username": "a.popov45",
+      "email": "a.popov45@mail.ru",
+      "address": {
+        "street": "ул. Школьная",
+        "suite": "кв. 101",
+        "city": "Казань",
+        "zipcode": "420013",
+        "geo": {
+          "lat": "55.7249",
+          "lng": "49.0184"
+        }
+      },
+      "phone": "+7 (910) 848-33-26",
+      "website": "popov.su",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 83,
+      "name": "Кирилл Павлов",
+      "username": "k.pavlov73",
+      "email": "k.pavlov73@yandex.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 10",
+        "city": "Ростов-на-Дону",
+        "zipcode": "344046",
+        "geo": {
+          "lat": "47.1507",
+          "lng": "39.6175"
+        }
+      },
+      "phone": "+7 (926) 760-45-19",
+      "website": "pavlov.com",
+      "company": {
+        "name": "ООО «Север»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 84,
+      "name": "Никита Соколов",
+      "username": "n.sokolov37",
+      "email": "n.sokolov37@mail.ru",
+      "address": {
+        "street": "ул. Пушкина",
+        "suite": "кв. 47",
+        "city": "Нижний Новгород",
+        "zipcode": "603055",
+        "geo": {
+          "lat": "56.3729",
+          "lng": "43.8664"
+        }
+      },
+      "phone": "+7 (950) 123-93-45",
+      "website": "sokolov.net",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 85,
+      "name": "Ирина Соколова",
+      "username": "i.sokolova30",
+      "email": "i.sokolova30@mail.ru",
+      "address": {
+        "street": "ул. Школьная",
+        "suite": "кв. 116",
+        "city": "Тула",
+        "zipcode": "300046",
+        "geo": {
+          "lat": "54.2404",
+          "lng": "37.5431"
+        }
+      },
+      "phone": "+7 (920) 735-25-44",
+      "website": "sokolova.com",
+      "company": {
+        "name": "ООО «СтройИнвест»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 86,
+      "name": "Анна Воробьёва",
+      "username": "a.vorobeva6",
+      "email": "a.vorobeva6@rambler.ru",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 142",
+        "city": "Новосибирск",
+        "zipcode": "630042",
+        "geo": {
+          "lat": "55.0143",
+          "lng": "82.9582"
+        }
+      },
+      "phone": "+7 (903) 958-37-48",
+      "website": "vorobeva.su",
+      "company": {
+        "name": "ООО «Ромашка»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 87,
+      "name": "Владимир Попов",
+      "username": "v.popov4",
+      "email": "v.popov4@yandex.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 134",
+        "city": "Екатеринбург",
+        "zipcode": "620059",
+        "geo": {
+          "lat": "56.9001",
+          "lng": "60.5449"
+        }
+      },
+      "phone": "+7 (910) 381-36-27",
+      "website": "popov.com",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 88,
+      "name": "Виктория Соколова",
+      "username": "v.sokolova50",
+      "email": "v.sokolova50@bk.ru",
+      "address": {
+        "street": "ул. Школьная",
+        "suite": "кв. 233",
+        "city": "Ростов-на-Дону",
+        "zipcode": "344003",
+        "geo": {
+          "lat": "47.2859",
+          "lng": "39.6260"
+        }
+      },
+      "phone": "+7 (915) 520-82-20",
+      "website": "sokolova.su",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "оптимизировать бизнес-процессы"
+      }
+    },
+    {
+      "id": 89,
+      "name": "Ольга Голубева",
+      "username": "o.golubeva76",
+      "email": "o.golubeva76@rambler.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 31",
+        "city": "Ростов-на-Дону",
+        "zipcode": "344047",
+        "geo": {
+          "lat": "47.1436",
+          "lng": "39.6103"
+        }
+      },
+      "phone": "+7 (900) 642-26-11",
+      "website": "golubeva.com",
+      "company": {
+        "name": "ООО «Технопарк»",
+        "catchPhrase": "Проактивное управление процессами",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 90,
+      "name": "Юлия Виноградова",
+      "username": "y.vinogradova19",
+      "email": "y.vinogradova19@yandex.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 71",
+        "city": "Елец",
+        "zipcode": "399780",
+        "geo": {
+          "lat": "52.6570",
+          "lng": "38.5459"
+        }
+      },
+      "phone": "+7 (900) 481-13-87",
+      "website": "vinogradova.su",
+      "company": {
+        "name": "ООО «Русь»",
+        "catchPhrase": "Гибкая платформа для роста бизнеса",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 91,
+      "name": "Михаил Кузнецов",
+      "username": "m.kuznetsov42",
+      "email": "m.kuznetsov42@mail.ru",
+      "address": {
+        "street": "ул. Молодёжная",
+        "suite": "кв. 117",
+        "city": "Новосибирск",
+        "zipcode": "630059",
+        "geo": {
+          "lat": "55.0493",
+          "lng": "82.9161"
+        }
+      },
+      "phone": "+7 (903) 167-40-13",
+      "website": "kuznetsov.ru",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 92,
+      "name": "Владимир Богданов",
+      "username": "v.bogdanov52",
+      "email": "v.bogdanov52@rambler.ru",
+      "address": {
+        "street": "ул. Центральная",
+        "suite": "кв. 212",
+        "city": "Казань",
+        "zipcode": "420055",
+        "geo": {
+          "lat": "55.8299",
+          "lng": "49.1706"
+        }
+      },
+      "phone": "+7 (910) 995-89-23",
+      "website": "bogdanov.com",
+      "company": {
+        "name": "ООО «Горизонт»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 93,
+      "name": "Павел Соловьёв",
+      "username": "p.solovev29",
+      "email": "p.solovev29@mail.ru",
+      "address": {
+        "street": "ул. Ленина",
+        "suite": "кв. 183",
+        "city": "Воронеж",
+        "zipcode": "394009",
+        "geo": {
+          "lat": "51.6563",
+          "lng": "39.2325"
+        }
+      },
+      "phone": "+7 (950) 119-41-51",
+      "website": "solovev.su",
+      "company": {
+        "name": "ООО «Аврора»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "развивать партнёрские сети"
+      }
+    },
+    {
+      "id": 94,
+      "name": "Татьяна Воробьёва",
+      "username": "t.vorobeva2",
+      "email": "t.vorobeva2@bk.ru",
+      "address": {
+        "street": "ул. Мира",
+        "suite": "кв. 237",
+        "city": "Воронеж",
+        "zipcode": "394013",
+        "geo": {
+          "lat": "51.5949",
+          "lng": "39.1827"
+        }
+      },
+      "phone": "+7 (960) 192-20-86",
+      "website": "vorobeva.su",
+      "company": {
+        "name": "ООО «Ромашка»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 95,
+      "name": "Елена Кузнецова",
+      "username": "e.kuznetsova78",
+      "email": "e.kuznetsova78@yandex.ru",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 189",
+        "city": "Воронеж",
+        "zipcode": "394066",
+        "geo": {
+          "lat": "51.7419",
+          "lng": "39.1449"
+        }
+      },
+      "phone": "+7 (980) 581-39-40",
+      "website": "kuznetsova.ru",
+      "company": {
+        "name": "ООО «Ромашка»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 96,
+      "name": "Алина Воробьёва",
+      "username": "a.vorobeva59",
+      "email": "a.vorobeva59@bk.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 174",
+        "city": "Нижний Новгород",
+        "zipcode": "603083",
+        "geo": {
+          "lat": "56.3681",
+          "lng": "44.0283"
+        }
+      },
+      "phone": "+7 (926) 926-95-53",
+      "website": "vorobeva.net",
+      "company": {
+        "name": "ООО «Меридиан»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 97,
+      "name": "Олег Виноградов",
+      "username": "o.vinogradov6",
+      "email": "o.vinogradov6@yandex.ru",
+      "address": {
+        "street": "ул. Гагарина",
+        "suite": "кв. 152",
+        "city": "Нижний Новгород",
+        "zipcode": "603042",
+        "geo": {
+          "lat": "56.3040",
+          "lng": "44.0015"
+        }
+      },
+      "phone": "+7 (920) 261-61-48",
+      "website": "vinogradov.ru",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Интеграция без границ",
+        "bs": "автоматизировать логистику"
+      }
+    },
+    {
+      "id": 98,
+      "name": "Илья Морозов",
+      "username": "i.morozov59",
+      "email": "i.morozov59@gmail.com",
+      "address": {
+        "street": "ул. Лесная",
+        "suite": "кв. 207",
+        "city": "Нижний Новгород",
+        "zipcode": "603075",
+        "geo": {
+          "lat": "56.2006",
+          "lng": "43.8533"
+        }
+      },
+      "phone": "+7 (950) 123-59-33",
+      "website": "morozov.ru",
+      "company": {
+        "name": "ООО «Эксперт»",
+        "catchPhrase": "Надёжные технологии для вашего успеха",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    },
+    {
+      "id": 99,
+      "name": "Олег Зайцев",
+      "username": "o.zaytsev59",
+      "email": "o.zaytsev59@mail.ru",
+      "address": {
+        "street": "ул. Советская",
+        "suite": "кв. 66",
+        "city": "Липецк",
+        "zipcode": "398067",
+        "geo": {
+          "lat": "52.5640",
+          "lng": "39.6450"
+        }
+      },
+      "phone": "+7 (950) 947-38-54",
+      "website": "zaytsev.net",
+      "company": {
+        "name": "ООО «Вектор»",
+        "catchPhrase": "Ориентированный на клиента отказоустойчивый подход",
+        "bs": "внедрять инновационные решения"
+      }
+    },
+    {
+      "id": 100,
+      "name": "Дмитрий Иванов",
+      "username": "d.ivanov59",
+      "email": "d.ivanov59@bk.ru",
+      "address": {
+        "street": "ул. Садовая",
+        "suite": "кв. 19",
+        "city": "Воронеж",
+        "zipcode": "394014",
+        "geo": {
+          "lat": "51.6224",
+          "lng": "39.1380"
+        }
+      },
+      "phone": "+7 (926) 177-32-69",
+      "website": "ivanov.com",
+      "company": {
+        "name": "ООО «Горизонт»",
+        "catchPhrase": "Многоуровневое клиент-серверное решение",
+        "bs": "масштабировать цифровые сервисы"
+      }
+    }
+  ]
